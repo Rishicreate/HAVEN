@@ -1,3 +1,21 @@
+# Haven
+
+A warm, all-ages personalized journaling and mental clarity web application.
+
+## Tech Stack
+- **Frontend:** Next.js 16 (React, pure JavaScript)
+- **Styling:** Tailwind CSS v4, shadcn/ui, next-themes
+- **Backend & Database:** Next.js Route Handlers, Supabase (PostgreSQL + pgvector), Drizzle ORM
+- **AI:** Gemini API (via Vercel AI SDK)
+- **Deployment:** Vercel
+
+## Setup
+Setup coming soon.
+
+
+
+//////////////////////////////////////////////////////////////////////////////////////////
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
